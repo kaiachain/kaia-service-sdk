@@ -38,7 +38,7 @@
   },
   "homepage": "https://github.com/kaiachain/kaia-service-sdk/blob/main/packages/bridges-starter-kit/celer/README.md",
   "dependencies": {
-    "axios": "^0.26.1",
+    "axios": "^1.23.0",
     "celer-web-utils": "^1.0.9",
     "ethers": "^5.7.1",
     "google-protobuf": "^3.20.0-rc.2",
